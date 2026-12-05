@@ -189,6 +189,7 @@ Game jams and sites with more AI-generated games. Some publish games from a sing
 - [Vibe Jam](https://vibejam.com/) - Annual browser game jam where AI must write most of the code, with over 2,000 entries across 2025 and 2026.
 - [Vibe1Up](https://vibe1up.com/) - Free AI-made browser games with 10 new picks every morning, each linking to the creator's own page, with a daily link check that archives games that go offline.
 - [vibecode.game](https://vibecode.game/vibe-coded-games) - Directory of vibe-coded games, filterable by AI tool, engine and genre.
+- [VibeGame](https://vibegames.top/) - Curated browser games made with AI coding agents, each on its own page naming the tool, engine and maker, embedded from the creator's official play link.
 - [VibeGamer](https://vibegamer.io/) - Free browser games made with AI coding tools, each with a page crediting the maker and the AI model, browsable by genre and by model, in 13 languages, with Play links to the maker's own site.
 - [VibeTopList](https://vibetoplist.com/) - Top vibe-coded games and AI-built indie games, ranked by player votes each month: 550+ browser, PC and mobile games, browsable by genre and platform, with Play links to each maker's own site.
 - [Whimcade](https://whimcade.com/) - An arcade of browser games created from one-paragraph prompts; an AI agent builds each game as a self-contained HTML5 bundle that creators can iterate on and publish. Free to play, no download or sign-up.
