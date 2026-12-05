@@ -33,6 +33,7 @@ Hand-picked AI games, grouped by genre. Each entry says what you do in the game.
 - [Eyrie](https://playeyrie.com/) - Drop-in co-op wave roguelike where you catch spirits, feed the shrine and fight the obelisk. Vibe Jam 2026 Most Atmospheric award. Built with Three.js.
 - [FragByte](https://www.fragbyte.fun/) - Valorant-inspired arena shooter against enemy waves, with a katana parry and a grappling hook. Built with Three.js.
 - [KÖTTBULLAR METAL](https://kottbullar-metal.vercel.app/) - Survive 15 minutes in a mosh pit where the death metal lyrics are IKEA product names. Vibe Jam 2026 Funniest Game award. Built with HTML5 Canvas.
+- [Midway: Open Pacific](https://midway.threenative.com/) - Fly Battle of the Pacific dogfights and carrier strikes in a 3D flight combat game that runs in the browser and as a native desktop build. Built with Claude · ThreeNative · Three.js.
 - [Null Range](https://nullrange.com/) - Multiplayer first-person space dogfights inspired by Elite: Dangerous, with sonar, boost and lasers. Vibe Jam 2026 Best Art Direction award. Built with Cursor · Three.js.
 - [Quasar Saz](https://github.com/cleak/quasar-saz/releases/tag/v1.1) - Six-stage action game with a boss fight that Claude Code designed from a dog's random keystrokes. Built with Claude Code · Godot.
 - [Ram Man: Half Goat, Half God](https://azreal-the-fallen.itch.io/ram-man) - Brawl through a rainy neon city as a half-goat demigod, throwing cars and enemies and hunting secret caches across Neon Row's four quarters. Built with Claude · Three.js, cannon-es.
@@ -167,6 +168,7 @@ Agent setups, MCP servers, starter kits and assets for vibe coding games with Cl
 - [Ritmo](https://github.com/typeonce-dev/ritmo) - Open-source, type-safe ECS runtime for TypeScript games, built for coding agents: wrong code doesn't compile and the error names the fix, with an agent skill, one-prompt setup, headless devtools and an llms.txt.
 - [Sketchfab](https://sketchfab.com/) - A platform for publishing, sharing, and discovering 3D, VR and AR content. Useful for game developers to showcase 3D models and interactive experiences.
 - [SpriteForge](https://www.spriteforge.tech/game-kit) - Hosted MCP server and Claude Code plugin that draws a matching pixel-art kit for the game an agent is building: hero, enemies, items, tiles and animations in one style, saved into the project as PNGs and sprite sheets.
+- [ThreeNative](https://threenative.com/) - Open-source (MIT) Three.js and TypeScript game framework for AI coding agents, with MCP servers for assets, playtests where the agent plays the real build, and native desktop and Android builds.
 - [Unity-MCP](https://github.com/IvanMurzak/Unity-MCP) - Open-source MCP server connecting AI agents to the Unity Editor and runtime, with 100+ built-in tools.
 - [Unreal-MCP](https://github.com/IvanMurzak/Unreal-MCP) - Open-source MCP server connecting AI agents to Unreal Engine 5.7, editor and runtime (C++ plugin + .NET sidecar).
 - [viber3d](https://github.com/instructa/viber3d) - A modern starter kit for 3D browser games powered by React Three Fiber and Three.js.
