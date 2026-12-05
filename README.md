@@ -33,6 +33,7 @@ Hand-picked AI games, grouped by genre. Each entry says what you do in the game.
 - [Eyrie](https://playeyrie.com/) - Drop-in co-op wave roguelike where you catch spirits, feed the shrine and fight the obelisk. Vibe Jam 2026 Most Atmospheric award. Built with Three.js.
 - [FragByte](https://www.fragbyte.fun/) - Valorant-inspired arena shooter against enemy waves, with a katana parry and a grappling hook. Built with Three.js.
 - [KÖTTBULLAR METAL](https://kottbullar-metal.vercel.app/) - Survive 15 minutes in a mosh pit where the death metal lyrics are IKEA product names. Vibe Jam 2026 Funniest Game award. Built with HTML5 Canvas.
+- [Midway: Open Pacific](https://midway.threenative.com/) - Fly Battle of the Pacific dogfights and carrier strikes in a 3D flight combat game that runs in the browser and as a native desktop build. Built with Claude · ThreeNative · Three.js.
 - [Null Range](https://nullrange.com/) - Multiplayer first-person space dogfights inspired by Elite: Dangerous, with sonar, boost and lasers. Vibe Jam 2026 Best Art Direction award. Built with Cursor · Three.js.
 - [Quasar Saz](https://github.com/cleak/quasar-saz/releases/tag/v1.1) - Six-stage action game with a boss fight that Claude Code designed from a dog's random keystrokes. Built with Claude Code · Godot.
 - [Ram Man: Half Goat, Half God](https://azreal-the-fallen.itch.io/ram-man) - Brawl through a rainy neon city as a half-goat demigod, throwing cars and enemies and hunting secret caches across Neon Row's four quarters. Built with Claude · Three.js, cannon-es.
