@@ -65,6 +65,7 @@ Hand-picked AI games, grouped by genre. Each entry says what you do in the game.
 
 - [A Game About Capybaras Delivering Food](https://capybara-vibejam26.leocoout.dev/) - Cozy multiplayer open world where capybaras deliver food orders around a city by scooter. Vibe Jam 2026 winner. Built with Claude Code · Three.js.
 - [Concordia](https://concordia.davidveksler.com/explore/) - Walk through a full-scale rotating space city, from a family kitchen to the metro, the shipyard and the launch track, with real physics underneath. Desktop browser needed for the 3D. Built with Claude Code · Three.js.
+- [Dilly Armadillo and the Case of the Rustled Rain Bell](https://lost-rabbit-digital.itch.io/dilly-armadillo-and-the-rusted-rain-bell) - Help a small armadillo deputy track down the stolen Rain Bell in a one-click cartoon detective adventure. Built with Claude Code · Godot.
 - [Forest Escape](https://www.escape.alexandre-grisey.fr/) - Search a dark forest by flashlight for seven blue flowers while spirits hunt you. Built with Cursor, Claude · Three.js.
 - [Grand Theft Tractor](https://redneck.hertzmc.com/) - Steal tractors, run moonshine and outrun the county deputies in an open-world redneck parody for adults, set in a real small Oklahoma town and playable on phone or desktop. Built with Claude Code, Hunyuan3D · Three.js.
 - [Halcyon](https://halcyon.billpwchan.art) - Walk, swim, sail and fly around a tropical atoll from sunrise to bioluminescent night, with an FFT ocean, a peak from real lidar and 43,000 scanned plants. Built with Claude Code · Three.js.
@@ -96,6 +97,7 @@ Hand-picked AI games, grouped by genre. Each entry says what you do in the game.
 - [Expo Tycoon](https://expotycoon.com/) - Idle tycoon game where you grow a trade show from one table to a full hall, with shared seasons that follow the moon and a net-worth leaderboard. Built with Claude Code · Three.js.
 - [Firewood Splitting Simulator](https://screen.toys/firewood/) - Tactile wood-chopping toy with a 3D-scanned stump, axe and logs, plus recorded sounds. Built with Claude · Three.js.
 - [Fishing](https://fishing.lureconcept.com/) - Sail across the open sea, cast lures for fish and spend coins on new lures. Built with Cursor, Claude, Grok · Three.js.
+- [Forge Mine Idle](https://lost-rabbit-digital.itch.io/forge-mine-idle) - Buy better tools while a bouncing pickaxe digs an endless shaft for ore, earning even while you are away. Built with Claude Code · Godot.
 - [HALFLIGHT](https://csaf.itch.io/halflight) - Run a vault of 43 decaying isotopes across five decay chains, where the decay pays you and a breach is a timed crisis you can still trade against. Built with HTML5 Canvas.
 - [Harness Hollow](https://harvest-hollow.up.railway.app/) - Co-op farming game for two, where you plant, raise animals and craft on one shared farm in real time, on desktop or phone. Built with Claude Code, Codex · Three.js.
 - [Inkline Town](https://inkline.typeonce.dev/) - City builder where you lay roads, house settlers and set up production chains to grow an island hamlet into a city, drawn in thin 3D line art. Built with Claude Code, Codex · Three.js.
@@ -119,6 +121,7 @@ Hand-picked AI games, grouped by genre. Each entry says what you do in the game.
 - [20-0](https://www.20-0.com/) - Draft an all-time NFL roster from random franchise eras and chase a perfect season. Built with Claude, Kimi.
 - [3D Tetris](https://3d-tetris-platforms.lovable.app/) - Stack 3D tetrominoes on floating platforms and fill whole layers to clear them. Built with Lovable · Three.js.
 - [After Hours: The Call from Room 214](https://tandemcasebook.itch.io/after-hours-room-214) - Two-player mystery where each player sees different clues on their own screen and you talk them through to trace a call from a room with no phone. First chapter free. Built with Codex · Three.js.
+- [Ecosphere Cascade](https://lost-rabbit-digital.itch.io/ecosphere-cascade) - Shoot water and grow trees to bring a polluted valley back to life in a bouncy physics puzzler. Built with Claude Code · Godot.
 - [EraGuessr](https://eraguessr.ai/play/daily) - Guess when and where a photorealistic scene from history is set, with a new scene every day. Built with Claude Code, Codex.
 - [GeoSports](https://geosports.app/) - Daily sports-geography quiz where you pin the locations behind five trivia questions on a map. Built with Claude.
 - [Grid Golf](https://gridgolf.netlify.app/) - Grid-based golf where you pick one of eight directions, get random shot power and try to finish under par. Built with HTML5 Canvas.
@@ -129,6 +132,7 @@ Hand-picked AI games, grouped by genre. Each entry says what you do in the game.
 - [Loop Heist](https://artigram.cafeboon.com/p/tn2w69k) - Puzzle game across six vaults where your previous run comes back as a ghost that holds pressure plates down while you walk through the door. Built with Claude · HTML5 Canvas.
 - [One Step Late](https://arkai.win/games/one-step-late/) - Daily logic puzzle where your shadow repeats your previous move and walks into the holes you avoid. Designed and coded end-to-end by an autonomous AI agent. Built with Claude Code · HTML5 Canvas.
 - [Sortaballs](https://sortaballs.vercel.app/) - Ball-sort puzzle with ten board modes and over 1,000 levels, each benchmarked against an optimal solver. Built with DeepSeek, OpenCode · React.
+- [Spud Customs](https://lost-rabbit-digital.itch.io/spud-customs) - Inspect potato passports, stamp them approved or denied, and stop border runners with missiles. Built with Claude Code · Godot.
 - [Suika Game](https://suika.live/) - Drop and merge fruits in a physics jar to grow ever bigger fruits, with leaderboards. Built with Cursor, Claude · Matter.js.
 - [Tic-Tac Cricket](https://tictaccricket.netlify.app/) - Roll dice for cricket runs and place them on a 3×4 grid, where lines of three earn bonus runs.
 - [Type Battles](https://www.typebattles.com/) - Typing game with combos, shields, ten levels, a final boss and daily challenges.
@@ -143,6 +147,7 @@ Hand-picked AI games, grouped by genre. Each entry says what you do in the game.
 - [Asteroid Assault](https://asteroid-ep9.pages.dev/) - Asteroids remake where you rotate, thrust and shoot rocks, grab power-ups and chase a global leaderboard. Built with HTML5 Canvas.
 - [BeetleJump](https://beetlejump.com/) - Multiplayer platformer race to climb to the top and become king. Vibe Jam 2026 Rage-Quit award. Built with Three.js.
 - [Deepmine](https://yjin94606-art.github.io/deepmine/) - Pixel-art drilling game where you dig down through a history of AI projects to uncover the portraits, recordings and documents buried in it. Built with Codex · HTML5 Canvas.
+- [Emberbloom](https://lost-rabbit-digital.itch.io/emberbloom) - Grab orbs as they ripen from teal to gold while avoiding red ones, against a draining clock. Built with Claude Code · Godot.
 - [Flappi Bird](https://flappi-bird.vercel.app/) - Flappy Bird in 3D with procedural obstacles, bee swarms, combos and power-ups. Built with Cursor, Claude, Grok · Three.js.
 - [Gravity](https://gravity.hertzmc.com/) - Grow a little planet with eyes from pebble to black hole by eating smaller space rocks, across six levels with boss fights plus an Endless mode, on phone or desktop. Built with Claude Code · HTML5 Canvas.
 - [Ophidian](https://ophidian.vercel.app/) - Minimalist Snake with on-screen arrow keys for mobile. Built with Claude · PixiJS.
@@ -152,6 +157,7 @@ Hand-picked AI games, grouped by genre. Each entry says what you do in the game.
 - [Second Tail](https://para1992.itch.io/second-tail) - Platformer where you guide two pet rats home through a cold city, swapping mid-air between one rat's double jump and the other's ram. Built with Claude Code, Codex · Unity.
 - [Space Defenders](https://jasonleow.com/space-defenders/) - Space Invaders-style shooter generated from a single prompt. Built with Claude 3.7 Sonnet · HTML5 Canvas.
 - [Super Jumper](https://super-jumper-game.web.app/) - Mario-style platformer level with physics jumping, enemies, boost items and a finish line. Built with Matter.js.
+- [Twin Tempo](https://lost-rabbit-digital.itch.io/twin-tempo) - Steer two orbiting planets, one fire and one ice, down a winding path by tapping on the beat. Built with Claude Code · Godot.
 - [Worrrrld!](https://www.worrrrld.com/) - Play a 30-second minigame, then send a friend a link to play the exact same round, and the better score wins. Built with Claude Code · Next.js.
 
 ## Tools & Frameworks
