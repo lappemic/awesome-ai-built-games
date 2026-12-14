@@ -1,0 +1,40 @@
+name: Close inactive items
+
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  issues: write
+  pull-requests: write
+
+jobs:
+  stale:
+    runs-on: ubuntu-latest
+    steps:
+      # Only items waiting on the author are touched. Everything else is left alone.
+      - uses: actions/stale@v9
+        with:
+          only-issue-labels: needs-info
+          only-pr-labels: waiting-for-author
+          days-before-stale: 14
+          days-before-close: 7
+          stale-issue-label: stale
+          stale-pr-label: stale
+          remove-stale-when-updated: true
+          stale-issue-message: >-
+            Thanks for your submission. We are still missing the details asked
+            for above. If there is no reply in the next 7 days, this issue will
+            close automatically. You are welcome to reopen it or submit again
+            at any time.
+          stale-pr-message: >-
+            Thanks for your pull request. It is still waiting for the changes
+            asked for above. If there is no update in the next 7 days, it will
+            close automatically. You are welcome to reopen it at any time.
+          close-issue-message: >-
+            Closing this issue because the details were not added. Thanks again
+            for the idea. Feel free to reopen it or submit again.
+          close-pr-message: >-
+            Closing this pull request because it was not updated. Thanks again
+            for the contribution. Feel free to reopen it when it is ready.

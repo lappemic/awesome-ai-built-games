@@ -45,4 +45,8 @@ Interested? [Open an issue](https://github.com/lappemic/awesome-ai-built-games/i
 
 ## Removals and fixes
 
-Dead link, wrong info, or want your own game removed? [Open an issue](https://github.com/lappemic/awesome-ai-built-games/issues/new) or send a pull request.
+Dead link, wrong info, or want your own game removed? [Open a fix issue](https://github.com/lappemic/awesome-ai-built-games/issues/new?template=fix-entry.yml) or send a pull request.
+
+## Maintenance
+
+Items labelled `needs-info` or `waiting-for-author` close after 3 weeks without a reply. You can reopen them at any time.
