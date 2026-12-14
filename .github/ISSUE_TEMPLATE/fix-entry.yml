@@ -1,0 +1,30 @@
+name: Fix or remove an entry
+description: Report a dead link, wrong info or ask for a removal.
+title: "[Fix]: "
+labels: ["fix"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form for entries already in the list. To suggest a new game, use the [submission form](https://github.com/lappemic/awesome-ai-built-games/issues/new?template=submit-game.yml).
+  - type: input
+    id: entry
+    attributes:
+      label: Entry name
+      description: The name exactly as it appears in the README.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong
+      description: Dead link, wrong description, wrong tools, or a request to remove the entry.
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: Proposed fix
+      description: The new link or text, or "remove it". Say if you are the creator.
+    validations:
+      required: true
