@@ -7,15 +7,29 @@ tracking parameters. Prints file:line: message and exits 1 on errors.
 """
 import re
 import sys
-from urllib.parse import urlsplit
+import unicodedata
+from urllib.parse import urlsplit, urlunsplit
 
 SECTIONS = ("Games", "Tools & Frameworks", "Directories")
-ENTRY = re.compile(r"^- \[(?P<name>[^\]]+)\]\((?P<url>https?://[^)\s]+)\) - (?P<desc>\S.*)$")
-TRACKING = re.compile(r"(^|[&;])(utm_|ref=|aff|fbclid=|gclid=)", re.I)
+URL = r"(?:[^()\s]|\([^()\s]*\))+"
+ENTRY = re.compile(
+    r"^- \[(?P<name>(?:[^\[\]]|\[[^\[\]]*\])+)\]\((?P<url>https?://" + URL + r")\) - (?P<desc>\S.*)$"
+)
+TRACKING = re.compile(r"(^|[&;])(utm_[a-z]+|ref|aff|affiliate|fbclid|gclid)=", re.I)
 
 
 def norm_url(url):
-    return url.rstrip("/").lower() if "#" not in url else url.rstrip("/")
+    """Lowercase scheme and host only, drop www and trailing slash, treat http like https."""
+    p = urlsplit(url)
+    host = (p.hostname or "").removeprefix("www.")
+    if p.port:
+        host += f":{p.port}"
+    return urlunsplit(("https", host, p.path.rstrip("/"), p.query, p.fragment))
+
+
+def sort_key(name):
+    text = unicodedata.normalize("NFKD", name)
+    return "".join(c for c in text if not unicodedata.combining(c)).casefold()
 
 
 def lint(text, path="README.md"):
@@ -41,8 +55,9 @@ def lint(text, path="README.md"):
         if not m:
             errors.append(f"{path}:{n}: entry does not match '- [Name](https://...) - Text.'")
             continue
-        name, url, desc = m["name"], m["url"], m["desc"]
-        if not (desc[0].isupper() or desc[0].isdigit()):
+        name, url, desc = m["name"], m["url"], m["desc"].strip()
+        first = desc.lstrip("\"'(\u201c\u2018") or " "
+        if not (first[0].isupper() or first[0].isdigit()):
             errors.append(f"{path}:{n}: description must start with a capital letter ({name})")
         if not desc.endswith("."):
             errors.append(f"{path}:{n}: description must end with a period ({name})")
@@ -53,7 +68,7 @@ def lint(text, path="README.md"):
             errors.append(f"{path}:{n}: duplicate URL, first used on line {seen[key]} ({name})")
         else:
             seen[key] = n
-        if prev and name.lower() < prev[0].lower():
+        if prev and sort_key(name) < sort_key(prev[0]):
             errors.append(
                 f"{path}:{n}: '{name}' is out of order, it belongs before '{prev[0]}' (line {prev[1]})"
             )

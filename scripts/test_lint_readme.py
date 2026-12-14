@@ -48,6 +48,23 @@ class LintTest(unittest.TestCase):
             errs = lint(wrap(f"- [A](https://a.example/?{q}) - One."))
             self.assertEqual(len(errs), 1, q)
 
+    def test_accents_sort(self):
+        self.assertEqual(lint(wrap("- [\u00c9lan](https://a.example) - One.", "- [Zed](https://z.example) - Two.")), [])
+        self.assertEqual(len(lint(wrap("- [Zed](https://z.example) - One.", "- [\u00c9lan](https://a.example) - Two."))), 1)
+
+    def test_affinity_ok(self):
+        self.assertEqual(lint(wrap("- [A](https://a.example/?affinity=1) - One.")), [])
+        self.assertEqual(len(lint(wrap("- [A](https://a.example/?x=1&affiliate=1) - One."))), 1)
+
+    def test_url_normalizing(self):
+        dup = lint(wrap("- [A](http://www.A.example/p) - One.", "- [B](https://a.example/p/) - Two."))
+        self.assertEqual(len(dup), 1)
+        self.assertEqual(lint(wrap("- [A](https://a.example/Path) - One.", "- [B](https://a.example/path) - Two.")), [])
+
+    def test_parens_and_quotes(self):
+        self.assertEqual(lint(wrap('- [X [beta]](https://en.wikipedia.org/wiki/X_(game)) - "Quoted" start.')), [])
+        self.assertEqual(lint(wrap("- [X](https://a.example) - 2D platformer.")), [])
+
 
 if __name__ == "__main__":
     unittest.main()
