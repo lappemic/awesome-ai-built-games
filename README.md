@@ -153,6 +153,7 @@ Hand-picked AI games, grouped by genre. Each entry says what you do in the game.
 - [Spud Customs](https://lost-rabbit-digital.itch.io/spud-customs) - Inspect potato passports, stamp them approved or denied, and stop border runners with missiles, in a free browser demo of the paid game. Built with Claude Code · Godot.
 - [Suika Game](https://suika.live/) - Drop and merge fruits in a physics jar to grow ever bigger fruits, with leaderboards. Built with Cursor, Claude · Matter.js.
 - [TAKEN AS READ](https://csaf.itch.io/taken-as-read) - A narrator describes each room and his sentences lie on the floor. Accept one and it becomes true, so a door he called locked really locks, across 15 rooms in five chapters. Built with Claude Code · JavaScript.
+- [This Repo Dies](https://github.com/connabyss/this-repo-dies) - Solve each puzzle issue before its deadline or the repository dies for good and its robot destroys the key to a sealed letter that opens only after all 100 puzzles. Built with Claude Code · GitHub Actions.
 - [Tic-Tac Cricket](https://tictaccricket.netlify.app/) - Roll dice for cricket runs and place them on a 3×4 grid, where lines of three earn bonus runs.
 - [Type Battles](https://www.typebattles.com/) - Typing game with combos, shields, ten levels, a final boss and daily challenges.
 - [WenWare](https://wen-ware.com/) - Time-travel GeoGuessr: explore 360° historical scenes and guess both the place and the year. Vibe Jam 2026 3rd place and Most Played award. Built with Codex · Three.js.
