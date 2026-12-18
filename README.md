@@ -162,6 +162,7 @@ Hand-picked AI games, grouped by genre. Each entry says what you do in the game.
 
 ### Arcade & Retro
 
+- [Abyssal Reel](https://playgama.ai/play/2hxljx2yoh3ug6) - Cast past ocean hazards, reel up 16 marine species across four sea zones, upgrade six vessels, and unlock Endless Abyss mode. Built with Gemini · HTML5 Canvas.
 - [AI WORMS](https://seymour8glass.itch.io/ai-worms) - Tap the glowing-eyed worms possessing your toaster, TV and lawnmower before they tunnel away, across eleven worlds that end in a boss fight in the Cloud. Built with Claude · HTML5 Canvas.
 - [Asteroid Assault](https://asteroid-ep9.pages.dev/) - Asteroids remake where you rotate, thrust and shoot rocks, grab power-ups and chase a global leaderboard. Built with HTML5 Canvas.
 - [BeetleJump](https://beetlejump.com/) - Multiplayer platformer race to climb to the top and become king. Vibe Jam 2026 Rage-Quit award. Built with Three.js.
