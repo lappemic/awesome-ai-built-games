@@ -158,6 +158,7 @@ Hand-picked AI games, grouped by genre. Each entry says what you do in the game.
 - [WenWare](https://wen-ware.com/) - Time-travel GeoGuessr: explore 360° historical scenes and guess both the place and the year. Vibe Jam 2026 3rd place and Most Played award. Built with Codex · Three.js.
 - [Wildlife](https://wildlife-game.netlify.app/) - Tap groups of matching colored tiles within 25 turns, where bigger groups score more.
 - [Word God](https://www.experimentswithai.com/word-god-mindfulness-game.html) - Combine words, starting from primordial concepts, to unlock new ones and grow a universe.
+- [Word Ladder Game](https://getwordladder.com/) - Transform a start word to an end word one letter at a time across daily ladders and a 79,648-word chain graph with a bidirectional BFS solver. Built with Codex, Gemini · Vanilla JS.
 - [Word Spies](https://wordspies.com/) - Codenames-style word game where any seat can be a person or an LLM, giving or guessing one-word clues with and against models, with every clue graded 0-100. Built with Claude Code · React.
 
 ### Arcade & Retro
