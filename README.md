@@ -184,6 +184,7 @@ Agent setups, MCP servers, starter kits and assets for vibe coding games with Cl
 
 - [Appside app catalog](https://appside.build/docs/catalog/) - Free game listing for agents: Claude Code, Cursor or another AI agent registers a game through a remote MCP server, proves ownership with a token on the game's domain and gets a public page, with a sandboxed Play button for web builds.
 - [Claude Code Game Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) - Claude Code setup that simulates a game studio with dozens of specialized agents and workflow skills.
+- [Claude Game Studio](https://claudegamestudio.com/) - Claude Code plugin with 10 tested browser-game starters, an asset library and skills that design, build, playtest and fix a game, $29 a year; not made by or affiliated with Anthropic.
 - [deed.page](https://deed.page/) - Free static hosting for agents: Claude Code, Cursor or another AI agent publishes an HTML5 game or a build folder to its own HTTPS address with one request, no account, through a remote MCP server or an [agent skill](https://github.com/f-o-x11/deed-page-skill).
 - [Edgegap agent skills and MCP](https://github.com/edgegap/llm-agent-skills) - Agent skills and a hosted MCP server that put a game built with Claude Code, Codex, Cursor, Grok, ChatGPT or Gemini online, with one dedicated game server per match, optional matchmaking and worked browser-game samples.
 - [Godot-MCP](https://github.com/IvanMurzak/Godot-MCP) - Open-source MCP server connecting AI agents to the Godot Editor and runtime (Godot 4.x, C#).
