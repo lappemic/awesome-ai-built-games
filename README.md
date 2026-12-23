@@ -131,6 +131,7 @@ Hand-picked AI games, grouped by genre. Each entry says what you do in the game.
 - [Vector Tango](https://www.vector-tango.com/play/) - 3D air traffic control simulator where you guide planes through busy airspace. Vibe Jam 2025 3rd place. Built with Three.js.
 - [VybeCiv](https://vaigames.com/vybeciv/) - Turn-based 4X where you build cities on Earth until the planet becomes one tile of the Solar System, and the Solar System one tile of the Galaxy. Built with Claude Code · PixiJS.
 - [VybeNomad](https://vaigames.com/vybenomad/) - Cozy life sim where you take remote gigs, build side-project apps and travel between nine cities to reach $10,000 without burning out. Built with Claude Code · Three.js.
+- [You Are the Sea](https://hardcoalgames.com/you-are-the-sea/) - Make waves to rock a ferry and spill the soup of a small robot waiter that learned to balance through reinforcement learning. Built with Claude · Three.js, MuJoCo.
 - [Zombi Craft](https://makar200410.github.io/Zombi_craft/play.html) - Build a voxel village with a friend, govern a rival settlement or lead the undead against the player defending the walls. Russian-language interface, solo in the browser. Built with Claude Code, OpenAI Codex · Three.js.
 
 ### Puzzle, Word & Trivia
