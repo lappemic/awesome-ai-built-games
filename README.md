@@ -128,6 +128,7 @@ Hand-picked AI games, grouped by genre. Each entry says what you do in the game.
 - [Simple RTS](https://simple-rts.com/play) - Gather gold and wood, build a base, train an army and battle an opponent, with online multiplayer and story missions. Built with Claude, GPT · Unity.
 - [Spinlings](https://github.com/416rehman/spinlings) - Collect, fuse, trade and duel one-of-a-kind pixel creatures that battle in a band above the prompt while Claude Code works. Built with Claude, Codex.
 - [Tabletop Arena](https://oblivionknight117.itch.io/tabletop-arena-web) - Lead gods, heroes and monsters in turn-based miniatures battles on a 3D tabletop, with real dice and figures that weaken as they take hits. Free browser demo. Built with Claude Code · Godot.
+- [Talk Her In](https://talkherin.hardcoalgames.com/) - Guide a helmsman who cannot see through the rocks to harbour by speaking or typing to him, with only the sea chart in front of you. Built with Claude Code · HTML5 Canvas.
 - [Vector Tango](https://www.vector-tango.com/play/) - 3D air traffic control simulator where you guide planes through busy airspace. Vibe Jam 2025 3rd place. Built with Three.js.
 - [VybeCiv](https://vaigames.com/vybeciv/) - Turn-based 4X where you build cities on Earth until the planet becomes one tile of the Solar System, and the Solar System one tile of the Galaxy. Built with Claude Code · PixiJS.
 - [VybeNomad](https://vaigames.com/vybenomad/) - Cozy life sim where you take remote gigs, build side-project apps and travel between nine cities to reach $10,000 without burning out. Built with Claude Code · Three.js.
@@ -138,6 +139,7 @@ Hand-picked AI games, grouped by genre. Each entry says what you do in the game.
 - [20-0](https://www.20-0.com/) - Draft an all-time NFL roster from random franchise eras and chase a perfect season. Built with Claude, Kimi.
 - [3D Tetris](https://3d-tetris-platforms.lovable.app/) - Stack 3D tetrominoes on floating platforms and fill whole layers to clear them. Built with Lovable · Three.js.
 - [After Hours: The Call from Room 214](https://tandemcasebook.itch.io/after-hours-room-214) - Two-player mystery where each player sees different clues on their own screen and you talk them through to trace a call from a room with no phone. First chapter free. Built with Codex · Three.js.
+- [Bellwater: Last Crossing](https://hardcoalgames.com/bellwater/) - Steer a small boat across currents, tides and ferry lanes to carry a flame to dark lighthouses, over 24 crossings. Built with Claude Code · HTML5 Canvas.
 - [Ecosphere Cascade](https://lost-rabbit-digital.itch.io/ecosphere-cascade) - Shoot water and grow trees to bring a polluted valley back to life in a bouncy physics puzzler. Built with Claude Code · Godot.
 - [EraGuessr](https://eraguessr.ai/play/daily) - Guess when and where a photorealistic scene from history is set, with a new scene every day. Built with Claude Code, Codex.
 - [Ferro](https://shabsand.github.io/ferro/play/) - Drag a heap of thousands of iron filings into the mould with a magnet, but move too fast and the tail gets left behind. Free browser demo with six levels. Built with Claude Code · TypeScript, WebGL2.
