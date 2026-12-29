@@ -217,6 +217,7 @@ Game jams and sites with more AI-generated games. Some publish games from a sing
 - [Neon Gamewall](https://neongamewall.com/) - Hand-picked free browser games, more than half credited to AI tools by their own creators, each with a page naming the tool and linking to the creator's site.
 - [OpenAI Developers Showcase: Games](https://developers.openai.com/showcase/games) - Official gallery of games built with Codex and GPT models, including the prompts behind them.
 - [OttersPlay](https://ottersplay.com/made-with-ai/) - Directory of AI-assisted browser games with creator credits, coding-tool and engine notes, controls, and links to the original games.
+- [oxodon](https://oxodon.com/) - Free showcase of 300+ browser games, 3D worlds and simulations made with AI, browsed as a feed of short clips, crediting makers where known, in 7 languages, with every work opening from its maker's own site.
 - [Player1AI](https://player1ai.com/) - Curated directory of 500+ free browser games made with AI, filterable by phone, controller and multiplayer, with every Play link going to the creator's own page.
 - [Vibe Jam](https://vibejam.com/) - Annual browser game jam where AI must write most of the code, with over 2,000 entries across 2025 and 2026.
 - [Vibe1Up](https://vibe1up.com/) - Free AI-made browser games with 10 new picks every morning, each linking to the creator's own page, with a daily link check that archives games that go offline.
