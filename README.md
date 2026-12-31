@@ -226,6 +226,7 @@ Game jams and sites with more AI-generated games. Some publish games from a sing
 - [VibeGamer](https://vibegamer.io/) - Free browser games made with AI coding tools, each with a page crediting the maker and the AI model, browsable by genre and by model, in 13 languages, with Play links to the maker's own site.
 - [VibeTopList](https://vibetoplist.com/) - Top vibe-coded games and AI-built indie games, ranked by player votes each month: 550+ browser, PC and mobile games, browsable by genre and platform, with Play links to each maker's own site.
 - [Whimcade](https://whimcade.com/) - An arcade of browser games created from one-paragraph prompts; an AI agent builds each game as a self-contained HTML5 bundle that creators can iterate on and publish. Free to play, no download or sign-up.
+- [Yokily Arcade](https://yokily.com/en/) - Curated bilingual (English/Chinese) directory of free indie browser games—including AI-assisted HTML5 games—with instant play, no forced sign-up, light/dark themes, and links back to creators' own game pages.
 - [Zadely](https://zadely.com/) - Hand-checked directory of free browser games built with AI coding agents, with pages crediting each game's creator, AI tools and engine, and Play links to the creator's own site.
 
 ## Related Lists
