@@ -168,6 +168,7 @@ Hand-picked AI games, grouped by genre. Each entry says what you do in the game.
 - [Deepmine](https://yjin94606-art.github.io/deepmine/) - Pixel-art drilling game where you dig down through a history of AI projects to uncover the portraits, recordings and documents buried in it. Built with Codex · HTML5 Canvas.
 - [Flappi Bird](https://flappi-bird.vercel.app/) - Flappy Bird in 3D with procedural obstacles, bee swarms, combos and power-ups. Built with Cursor, Claude, Grok · Three.js.
 - [Gravity](https://gravity.hertzmc.com/) - Grow a little planet with eyes from pebble to black hole by eating smaller space rocks, across six levels with boss fights plus an Endless mode, on phone or desktop. Built with Claude Code · HTML5 Canvas.
+- [Mailpocalypse](https://youzh0003.itch.io/mailpocalypse-demo) - Sweep a ring over 99,999+ unread emails to read them, buy upgrades to sweep faster, and face a boss at the end of each day. Free browser demo. Built with Claude · Godot.
 - [Ophidian](https://ophidian.vercel.app/) - Minimalist Snake with on-screen arrow keys for mobile. Built with Claude · PixiJS.
 - [Oyster Arcade](https://arcade.oyster.to/) - CRT-style arcade cabinet with four games, including Invaders and Carrier Defense, and shared leaderboards. Built with Claude Code · HTML5 Canvas.
 - [Pocket Salvage](https://pocket-salvage.web.app/) - Drive a swinging crane, swap between a magnet and a claw, and sort scrap into bins before the clock runs out, through five weather levels. Built with Claude, Codex · Godot.
