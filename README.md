@@ -215,6 +215,7 @@ Game jams and sites with more AI-generated games. Some publish games from a sing
 - [GameDaily.ai](https://gamedaily.ai/) - A brand-new AI-generated browser game published every day — the concept, code, art, and sound all created entirely by AI. Hundreds of free games to play instantly, no download or sign-up, browsable by genre.
 - [klyo games](https://games.klyo.pl/) - Browser games from independent developers, including games built with AI assistants, playable from a link with no install or account.
 - [Neon Gamewall](https://neongamewall.com/) - Hand-picked free browser games, more than half credited to AI tools by their own creators, each with a page naming the tool and linking to the creator's site.
+- [NorGamer](https://norgamer.com/) - Free browser game directory with 860+ games made using AI coding tools such as Claude, GPT, Gemini and Codex, with short video previews before play, English and Chinese pages, and an MCP endpoint for submitting games.
 - [OpenAI Developers Showcase: Games](https://developers.openai.com/showcase/games) - Official gallery of games built with Codex and GPT models, including the prompts behind them.
 - [OttersPlay](https://ottersplay.com/made-with-ai/) - Directory of AI-assisted browser games with creator credits, coding-tool and engine notes, controls, and links to the original games.
 - [Player1AI](https://player1ai.com/) - Curated directory of 500+ free browser games made with AI, filterable by phone, controller and multiplayer, with every Play link going to the creator's own page.
